@@ -15,325 +15,7 @@
       href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <style>
-      :root {
-        color-scheme: light;
-        font-family: "Noto Sans KR", sans-serif;
-        color: #191c1b;
-        background: #f9faf7;
-        font-synthesis: none;
-        text-rendering: optimizeLegibility;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-        font-weight: 400;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        min-width: 320px;
-        margin: 0;
-        background: #f9faf7;
-      }
-
-      button,
-      input {
-        font: inherit;
-      }
-
-      button {
-        cursor: pointer;
-      }
-
-      .page {
-        display: flex;
-        width: min(1152px, calc(100% - 48px));
-        min-height: 100vh;
-        flex-direction: column;
-        gap: 48px;
-        margin: 0 auto;
-        padding: 48px 0;
-      }
-
-      .hero {
-        display: grid;
-        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-        align-items: center;
-        gap: 24px;
-      }
-
-      h1,
-      h2,
-      h3 {
-        font-family: "Gowun Batang", serif;
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(2rem, 4vw, 3rem);
-        letter-spacing: -0.02em;
-        line-height: 1.2;
-      }
-
-      .intro {
-        max-width: 590px;
-        margin: 16px 0 0;
-        color: #404945;
-        font-size: 1rem;
-        line-height: 1.65;
-        word-break: keep-all;
-      }
-
-      .hero-image,
-      .destination-image {
-        display: block;
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        object-fit: cover;
-      }
-
-      .hero-image-frame,
-      .destination-image-frame {
-        overflow: hidden;
-        border: 1px solid #c0c8c4;
-        background: #f3f4f1;
-      }
-
-      .hero-image-frame {
-        border-radius: 8px;
-      }
-
-      .section-heading {
-        display: flex;
-        align-items: baseline;
-        justify-content: space-between;
-        gap: 16px;
-        margin-bottom: 24px;
-        padding-bottom: 16px;
-        border-bottom: 1px solid #c0c8c4;
-      }
-
-      h2 {
-        margin: 0;
-        font-size: 1.75rem;
-        letter-spacing: -0.02em;
-        line-height: 1.3;
-      }
-
-      .destination-count {
-        flex: 0 0 auto;
-        color: #316574;
-        font-size: 0.8125rem;
-        font-variant-numeric: tabular-nums;
-      }
-
-      .destination-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        align-items: stretch;
-        gap: 24px;
-      }
-
-      .destination-card {
-        display: flex;
-        min-width: 0;
-        flex-direction: column;
-        justify-content: space-between;
-        overflow: hidden;
-        border: 1px solid #c0c8c4;
-        border-radius: 8px;
-        background: #fff;
-      }
-
-      .destination-image-frame {
-        border-width: 0 0 1px;
-      }
-
-      .destination-copy {
-        padding: 20px;
-      }
-
-      h3 {
-        margin: 0;
-        font-size: 1.375rem;
-        letter-spacing: 0;
-        line-height: 1.4;
-      }
-
-      .destination-copy p {
-        margin: 8px 0 0;
-        color: #404945;
-        font-size: 0.875rem;
-        line-height: 1.6;
-        word-break: keep-all;
-      }
-
-      .card-actions {
-        display: flex;
-        justify-content: flex-end;
-        gap: 8px;
-        padding: 8px 20px 20px;
-        border-top: 1px solid #c0c8c4;
-      }
-
-      .button {
-        min-height: 36px;
-        padding: 7px 16px;
-        border: 1px solid #c0c8c4;
-        border-radius: 4px;
-        background: #fff;
-        color: #191c1b;
-        font-size: 0.8125rem;
-        font-weight: 500;
-        transition: background-color 120ms ease-out;
-      }
-
-      .button:hover {
-        background: #f3f4f1;
-      }
-
-      .button-danger {
-        color: #ba1a1a;
-      }
-
-      .add-destination {
-        padding: 28px;
-        border: 1px solid #c0c8c4;
-        border-radius: 12px;
-        background: #f3f4f1;
-      }
-
-      .add-destination > p {
-        margin: 8px 0 20px;
-        color: #404945;
-        font-size: 0.875rem;
-        line-height: 1.6;
-      }
-
-      .destination-form {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 16px;
-      }
-
-      .field {
-        display: flex;
-        min-width: 0;
-        flex-direction: column;
-        gap: 6px;
-      }
-
-      .field label {
-        color: #191c1b;
-        font-size: 0.75rem;
-        font-weight: 500;
-      }
-
-      .field input {
-        width: 100%;
-        min-height: 42px;
-        padding: 8px 12px;
-        border: 1px solid #c0c8c4;
-        border-radius: 4px;
-        outline: none;
-        background: #fff;
-        color: #191c1b;
-        font-size: 0.875rem;
-      }
-
-      .field input:focus-visible {
-        border-color: #104337;
-        box-shadow: 0 0 0 2px rgb(49 101 116 / 22%);
-      }
-
-      .button-primary {
-        display: inline-flex;
-        min-height: 42px;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        grid-column: 1 / -1;
-        border-color: #104337;
-        background: #104337;
-        color: #fff;
-        font-size: 0.875rem;
-        font-weight: 600;
-      }
-
-      .button-primary:hover {
-        background: #2b5b4e;
-      }
-
-      .add-icon {
-        font-size: 1.1rem;
-        line-height: 1;
-      }
-
-      @media (max-width: 1023px) {
-        .destination-grid {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-      }
-
-      @media (max-width: 767px) {
-        .page {
-          width: min(100% - 32px, 560px);
-          gap: 36px;
-          padding: 32px 0;
-        }
-
-        .hero {
-          grid-template-columns: 1fr;
-          gap: 20px;
-        }
-
-        .hero-image-frame {
-          order: -1;
-        }
-
-        .section-heading {
-          margin-bottom: 20px;
-        }
-
-        .destination-grid {
-          grid-template-columns: 1fr;
-          gap: 16px;
-        }
-      }
-
-      @media (max-width: 480px) {
-        .section-heading {
-          align-items: flex-start;
-        }
-
-        h2 {
-          font-size: 1.5rem;
-        }
-
-        .add-destination {
-          padding: 20px;
-        }
-
-        .destination-form {
-          grid-template-columns: 1fr;
-        }
-
-        .button-primary {
-          grid-column: auto;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        *,
-        *::before,
-        *::after {
-          scroll-behavior: auto !important;
-          transition-duration: 0.01ms !important;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main class="page">
@@ -356,7 +38,7 @@
         </div>
       </header>
 
-      <section aria-labelledby="destinations-heading">
+      <section id="destination-list-section" aria-labelledby="destinations-heading">
         <div class="section-heading">
           <h2 id="destinations-heading">추천 여행지</h2>
           <span class="destination-count">총 6곳</span>
@@ -478,24 +160,57 @@
         </div>
       </section>
 
-      <section class="add-destination" aria-labelledby="add-destination-heading">
+      <section
+        class="destination-detail"
+        aria-labelledby="destination-detail-heading"
+        hidden
+      >
+        <button class="button detail-back" type="button">목록으로 돌아가기</button>
+        <div class="detail-card">
+          <div class="detail-image-frame">
+            <img class="detail-image" alt="" />
+          </div>
+          <div class="detail-copy">
+            <h2 id="destination-detail-heading"></h2>
+            <p class="detail-description"></p>
+            <div class="detail-info-grid">
+              <section class="detail-info">
+                <h3>가기 좋은 시간</h3>
+                <p class="detail-best-time"></p>
+              </section>
+              <section class="detail-info">
+                <h3>주의할 점</h3>
+                <p class="detail-caution"></p>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="add-destination-section"
+        class="add-destination"
+        aria-labelledby="add-destination-heading"
+      >
         <h2 id="add-destination-heading">새로운 여행지 추가</h2>
         <p>기억에 남는 시애틀의 바다나 숲, 산책로를 목록에 더해 보세요.</p>
-        <form class="destination-form">
+        <form class="destination-form" novalidate>
           <div class="field">
             <label for="destination-name">여행지 이름</label>
-            <input id="destination-name" name="name" type="text" />
+            <input id="destination-name" name="name" type="text" required />
           </div>
           <div class="field">
             <label for="destination-description">한 줄 소개</label>
             <input id="destination-description" name="description" type="text" />
           </div>
-          <button class="button button-primary" type="button">
+          <button class="button button-primary" type="submit">
             <span class="add-icon" aria-hidden="true">+</span>
-            추가
+            <span class="button-label">추가</span>
           </button>
         </form>
+        <p id="destination-message" class="form-message" role="status" aria-live="polite" hidden></p>
       </section>
     </main>
+    <script src="app.js" defer></script>
   </body>
 </html>
