@@ -41,122 +41,9 @@
       <section id="destination-list-section" aria-labelledby="destinations-heading">
         <div class="section-heading">
           <h2 id="destinations-heading">추천 여행지</h2>
-          <span class="destination-count">총 6곳</span>
+          <span class="destination-count">총 0곳</span>
         </div>
         <div class="destination-grid">
-          <article class="destination-card">
-            <div class="destination-image-frame">
-              <img
-                class="destination-image"
-                src="assets/pike-place.jpg"
-                alt="파이크 플레이스 마켓과 바다 전망"
-                loading="lazy"
-              />
-            </div>
-            <div class="destination-copy">
-              <h3>파이크 플레이스 마켓</h3>
-              <p>싱싱한 해산물과 계절 꽃, 바닷바람이 어우러지는 시애틀의 오래된 시장.</p>
-            </div>
-            <div class="card-actions">
-              <button class="button" type="button">수정</button>
-              <button class="button button-danger" type="button">삭제</button>
-            </div>
-          </article>
-
-          <article class="destination-card">
-            <div class="destination-image-frame">
-              <img
-                class="destination-image"
-                src="assets/discovery-park.jpg"
-                alt="디스커버리 파크 숲길과 등대"
-                loading="lazy"
-              />
-            </div>
-            <div class="destination-copy">
-              <h3>디스커버리 파크</h3>
-              <p>울창한 상록수 숲길 끝에 퓨젯 사운드 등대와 잔잔한 바다가 펼쳐지는 곳.</p>
-            </div>
-            <div class="card-actions">
-              <button class="button" type="button">수정</button>
-              <button class="button button-danger" type="button">삭제</button>
-            </div>
-          </article>
-
-          <article class="destination-card">
-            <div class="destination-image-frame">
-              <img
-                class="destination-image"
-                src="assets/kerry-park.jpg"
-                alt="케리 파크에서 바라본 시애틀과 레이니어 산"
-                loading="lazy"
-              />
-            </div>
-            <div class="destination-copy">
-              <h3>케리 파크</h3>
-              <p>스페이스 니들과 구름 낀 레이니어 산이 한눈에 들어오는 언덕 전망대.</p>
-            </div>
-            <div class="card-actions">
-              <button class="button" type="button">수정</button>
-              <button class="button button-danger" type="button">삭제</button>
-            </div>
-          </article>
-
-          <article class="destination-card">
-            <div class="destination-image-frame">
-              <img
-                class="destination-image"
-                src="assets/gas-works-park.jpg"
-                alt="가스 웍스 파크에서 본 유니언 호수"
-                loading="lazy"
-              />
-            </div>
-            <div class="destination-copy">
-              <h3>가스 웍스 파크</h3>
-              <p>유니언 호수의 요트와 도심 스카이라인을 바라보며 쉬기 좋은 잔디 언덕.</p>
-            </div>
-            <div class="card-actions">
-              <button class="button" type="button">수정</button>
-              <button class="button button-danger" type="button">삭제</button>
-            </div>
-          </article>
-
-          <article class="destination-card">
-            <div class="destination-image-frame">
-              <img
-                class="destination-image"
-                src="assets/seattle-hero.jpg"
-                alt="베인브리지 아일랜드로 향하는 페리와 숲"
-                loading="lazy"
-              />
-            </div>
-            <div class="destination-copy">
-              <h3>베인브리지 아일랜드</h3>
-              <p>페리를 타고 안개 낀 바다를 건너 만나는 조용한 섬마을과 숲길.</p>
-            </div>
-            <div class="card-actions">
-              <button class="button" type="button">수정</button>
-              <button class="button button-danger" type="button">삭제</button>
-            </div>
-          </article>
-
-          <article class="destination-card">
-            <div class="destination-image-frame">
-              <img
-                class="destination-image"
-                src="assets/gas-works-park.jpg"
-                alt="올림픽 조각 공원의 해안 산책로"
-                loading="lazy"
-              />
-            </div>
-            <div class="destination-copy">
-              <h3>올림픽 조각 공원</h3>
-              <p>엘리엇 베이 해안 산책로를 따라 야외 조각 작품과 바다를 함께 거니는 공원.</p>
-            </div>
-            <div class="card-actions">
-              <button class="button" type="button">수정</button>
-              <button class="button button-danger" type="button">삭제</button>
-            </div>
-          </article>
         </div>
       </section>
 
@@ -175,12 +62,12 @@
             <p class="detail-description"></p>
             <div class="detail-info-grid">
               <section class="detail-info">
-                <h3>가기 좋은 시간</h3>
-                <p class="detail-best-time"></p>
+                <h3>위도</h3>
+                <p class="detail-latitude"></p>
               </section>
               <section class="detail-info">
-                <h3>주의할 점</h3>
-                <p class="detail-caution"></p>
+                <h3>경도</h3>
+                <p class="detail-longitude"></p>
               </section>
             </div>
           </div>
@@ -203,6 +90,28 @@
             <label for="destination-description">한 줄 소개</label>
             <input id="destination-description" name="description" type="text" />
           </div>
+          <div class="field">
+            <label for="destination-latitude">위도</label>
+            <input
+              id="destination-latitude"
+              name="latitude"
+              type="number"
+              min="-90"
+              max="90"
+              step="any"
+            />
+          </div>
+          <div class="field">
+            <label for="destination-longitude">경도</label>
+            <input
+              id="destination-longitude"
+              name="longitude"
+              type="number"
+              min="-180"
+              max="180"
+              step="any"
+            />
+          </div>
           <button class="button button-primary" type="submit">
             <span class="add-icon" aria-hidden="true">+</span>
             <span class="button-label">추가</span>
@@ -211,6 +120,8 @@
         <p id="destination-message" class="form-message" role="status" aria-live="polite" hidden></p>
       </section>
     </main>
+    <script src="config.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
     <script src="app.js" defer></script>
   </body>
 </html>
